@@ -7,14 +7,12 @@ I add new problems regularly as I practice.
 
 ## 📌 Profiles
 
-| Platform | Link |
-|----------|------|
-| LeetCode | [SubikshanS]([https://leetcode.com/u/sz2099/](https://leetcode.com/u/subikshannn/)) |
-| CodeChef | [kl_99250040741](https://www.codechef.com/users/kl_99250040741) |
+- [LeetCode](https://leetcode.com/u/subikshannn/)
+- [CodeChef](https://www.codechef.com/users/kl_99250040741)
 
 ## 📂 Problems
 
-### USACO COMPETITVE PROGRAMMING
+### USACO Bronze: Simulation
 
 | # | Problem | Solution |
 |---|---------|----------|
