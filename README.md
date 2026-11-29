@@ -1,19 +1,49 @@
-# cp-solutions
+# 🏆 Competitive Programming Solutions
 
-A collection of competitive programming solutions and practice problem implementations.
+My solutions to competitive programming problems, written in **C++**.
+I add new problems regularly as I practice.
 
-## Profiles
+[![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)](https://isocpp.org/)
 
-- [LeetCode](https://leetcode.com/u/sz2099/)
-- [CodeChef](https://www.codechef.com/users/kl_99250040741)
+## 📌 Profiles
 
-## USACO Bronze - Simulation
+| Platform | Link |
+|----------|------|
+| LeetCode | [sz2099](https://leetcode.com/u/sz2099/) |
+| CodeChef | [kl_99250040741](https://www.codechef.com/users/kl_99250040741) |
 
-| Problem | Topic | Solution |
-|---|---|---|
-| The Bucket List | Simulation | [blist.cpp](Simulation/blist.cpp) |
-| The Cow-Signal | Simulation | [cowsignal.cpp](Simulation/cowsignal.cpp) |
-| The Lost Cow | Simulation | [lostcow.cpp](Simulation/lostcow.cpp) |
-| The Bovine Shuffle | Simulation | [shuffle.cpp](Simulation/shuffle.cpp) |
-| Speeding Ticket | Simulation | [speeding.cpp](Simulation/speeding.cpp) |
-| Measuring Traffic | Simulation | [traffic.cpp](Simulation/traffic.cpp) |
+## 📂 Problems
+
+### USACO COMPETITVE PROGRAMMING
+
+| # | Problem | Solution |
+|---|---------|----------|
+| 1 | The Bucket List | [blist.cpp](Simulation/blist.cpp) |
+| 2 | The Cow-Signal | [cowsignal.cpp](Simulation/cowsignal.cpp) |
+| 3 | The Lost Cow | [lostcow.cpp](Simulation/lostcow.cpp) |
+| 4 | The Bovine Shuffle | [shuffle.cpp](Simulation/shuffle.cpp) |
+| 5 | Speeding Ticket | [speeding.cpp](Simulation/speeding.cpp) |
+| 6 | Measuring Traffic | [traffic.cpp](Simulation/traffic.cpp) |
+
+## 🗂️ Repository Structure
+
+```
+.
+├── Simulation/      # USACO Bronze simulation problems
+└── README.md
+```
+
+New topics (greedy, sorting, and so on) will be added as separate folders.
+
+## ▶️ How to Run
+
+```bash
+g++ -std=c++17 Simulation/blist.cpp -o blist
+./blist
+```
+
+On Windows, run `blist.exe` instead of `./blist`. USACO problems read from files or standard input, so check the top of each solution for how it handles input.
+
+## 📬 Contact
+
+[LinkedIn](https://www.linkedin.com/in/subikshan-dev/)
