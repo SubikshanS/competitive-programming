@@ -9,7 +9,7 @@ I add new problems regularly as I practice.
 
 | Platform | Link |
 |----------|------|
-| LeetCode | [sz2099](https://leetcode.com/u/sz2099/) |
+| LeetCode | [SubikshanS]([https://leetcode.com/u/sz2099/](https://leetcode.com/u/subikshannn/)) |
 | CodeChef | [kl_99250040741](https://www.codechef.com/users/kl_99250040741) |
 
 ## 📂 Problems
