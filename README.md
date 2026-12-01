@@ -17,3 +17,5 @@ A collection of competitive programming solutions and practice problem implement
 | The Bovine Shuffle | Simulation | [shuffle.cpp](Simulation/shuffle.cpp) |
 | Speeding Ticket | Simulation | [speeding.cpp](Simulation/speeding.cpp) |
 | Measuring Traffic | Simulation | [traffic.cpp](Simulation/traffic.cpp) |
+| Circular Barn | Simulation | [cbarn.cpp](Simulation/cbarn.cpp) |
+| Block Game | Simulation | [blocks.cpp](Simulation/blocks.cpp) |
