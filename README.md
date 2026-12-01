@@ -1,13 +1,18 @@
-# cp-solutions
+# 🏆 Competitive Programming Solutions
 
-A collection of competitive programming solutions and practice problem implementations.
+My solutions to competitive programming problems, written in **C++**.
+I add new problems regularly as I practice.
 
-## Profiles
+[![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)](https://isocpp.org/)
 
-- [LeetCode](https://leetcode.com/u/sz2099/)
+## 📌 Profiles
+
+- [LeetCode](https://leetcode.com/u/subikshannn/)
 - [CodeChef](https://www.codechef.com/users/kl_99250040741)
 
-## USACO Bronze - Simulation
+## 📂 Problems
+
+### USACO Bronze: Simulation
 
 | Problem | Topic | Solution |
 |---|---|---|
@@ -17,5 +22,3 @@ A collection of competitive programming solutions and practice problem implement
 | The Bovine Shuffle | Simulation | [shuffle.cpp](Simulation/shuffle.cpp) |
 | Speeding Ticket | Simulation | [speeding.cpp](Simulation/speeding.cpp) |
 | Measuring Traffic | Simulation | [traffic.cpp](Simulation/traffic.cpp) |
-| Circular Barn | Simulation | [cbarn.cpp](Simulation/cbarn.cpp) |
-| Block Game | Simulation | [blocks.cpp](Simulation/blocks.cpp) |
