@@ -17,6 +17,8 @@ I add new problems regularly as I practice.
 | Problem | Topic | Solution |
 |---|---|---|
 | The Bucket List | Simulation | [blist.cpp](Simulation/blist.cpp) |
+| Blocks | Simulation | [blocks.cpp](Simulation/blocks.cpp) |
+| The Circular Barn | Simulation | [cbarn.cpp](Simulation/cbarn.cpp) |
 | The Cow-Signal | Simulation | [cowsignal.cpp](Simulation/cowsignal.cpp) |
 | The Lost Cow | Simulation | [lostcow.cpp](Simulation/lostcow.cpp) |
 | The Bovine Shuffle | Simulation | [shuffle.cpp](Simulation/shuffle.cpp) |
