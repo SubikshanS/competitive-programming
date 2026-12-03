@@ -1,4 +1,11 @@
-// Source: https://usaco.guide/general/io
+/*
+Problem: Blocks
+Division and Category: USACO Bronze, Simulation
+Approach: For each pair of words, add the larger letter frequency from either
+word to the required total for that letter.
+Time Complexity: O(N * L + 26N), where L is the maximum word length.
+Space Complexity: O(N * L + 26).
+*/
 
 #include <bits/stdc++.h>
 using namespace std;

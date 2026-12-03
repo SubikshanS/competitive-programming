@@ -1,4 +1,11 @@
-// Source: https://usaco.guide/general/io
+/*
+Problem: The Circular Barn
+Division and Category: USACO Bronze, Simulation
+Approach: Try each room as the entrance and calculate the total distance
+traveled by cows assigned to that room.
+Time Complexity: O(N^2).
+Space Complexity: O(N).
+*/
 
 #include <bits/stdc++.h>
 using namespace std;

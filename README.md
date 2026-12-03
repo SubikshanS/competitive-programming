@@ -21,6 +21,8 @@ I add new problems regularly as I practice.
 | The Circular Barn | Simulation | [cbarn.cpp](Simulation/cbarn.cpp) |
 | The Cow-Signal | Simulation | [cowsignal.cpp](Simulation/cowsignal.cpp) |
 | The Lost Cow | Simulation | [lostcow.cpp](Simulation/lostcow.cpp) |
+| Milk Measurement | Simulation | [measurement.cpp](Simulation/measurement.cpp) |
+| Mowing the Field | Simulation | [mowing.cpp](Simulation/mowing.cpp) |
 | The Bovine Shuffle | Simulation | [shuffle.cpp](Simulation/shuffle.cpp) |
 | Speeding Ticket | Simulation | [speeding.cpp](Simulation/speeding.cpp) |
 | Measuring Traffic | Simulation | [traffic.cpp](Simulation/traffic.cpp) |
