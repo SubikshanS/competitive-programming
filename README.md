@@ -33,3 +33,4 @@ I add new problems regularly as I practice.
 | Problem | Topic | Solution |
 |---|---|---|
 | Maximum Distance | Complete Search | [maxdist.cpp](Complete%20Search/maxdist.cpp) |
+| Milk Pails | Complete Search | [pails.cpp](Complete%20Search/pails.cpp) |
