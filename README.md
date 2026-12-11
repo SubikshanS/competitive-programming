@@ -27,3 +27,9 @@ I add new problems regularly as I practice.
 | The Bovine Shuffle | Simulation | [shuffle.cpp](Simulation/shuffle.cpp) |
 | Speeding Ticket | Simulation | [speeding.cpp](Simulation/speeding.cpp) |
 | Measuring Traffic | Simulation | [traffic.cpp](Simulation/traffic.cpp) |
+
+### USACO Bronze: Complete Search
+
+| Problem | Topic | Solution |
+|---|---|---|
+| Maximum Distance | Complete Search | [maxdist.cpp](Complete%20Search/maxdist.cpp) |
